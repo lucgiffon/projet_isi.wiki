@@ -69,4 +69,5 @@ Creez un fichier settings.xml et ouvrez le avec votre éditeur de texte favori, 
 
 **Attention!! Regardez bien le code et remplacez les champs qui le nécessitent**
 
-`mvn clean install assembly:single liquibase:update -PidProfile`
+    cd projet_isi/projet_ISI
+    mvn clean install assembly:single liquibase:update -PidProfile
