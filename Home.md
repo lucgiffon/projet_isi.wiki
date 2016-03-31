@@ -45,7 +45,7 @@ Creez un fichier settings.xml et ouvrez le avec votre éditeur de texte favori, 
 	<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
 	   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-	 					  ```https://maven.apache.org/xsd/settings-1.0.0.xsd">
+	 					  https://maven.apache.org/xsd/settings-1.0.0.xsd">
 	 	<profiles>
 	 		<profile>
 	 			<id>_idProfile (ex: votre nom)_</id>
