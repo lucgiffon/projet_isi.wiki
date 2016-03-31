@@ -72,4 +72,4 @@ Creez un fichier settings.xml et ouvrez le avec votre éditeur de texte favori, 
     cd projet_isi/projet_ISI
     mvn clean install assembly:single liquibase:update -P_idProfile_
     cd target/
-    java -jar _nomdujar_
+    java -jar projetisiGouverneurGiffon-jar-with-dependencies.jar
