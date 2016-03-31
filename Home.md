@@ -8,6 +8,7 @@ Le but du projet était de mettre en pratique les enseignements reçus au cours 
 ## Sources de données
 
 Les données ont été obtenues sur le site [www.data.gouv.fr](www.data.gouv.fr) et concernent:
+
 1. [Le taux de mortalité infantile (pour 1000 naissances vivantes) de 1960 à 2011](https://www.data.gouv.fr/fr/datasets/taux-de-mortalite-infantile-pour-1-000-naissances-vivantes-de-1960-a-2011-dp/)
 2. [Le Chômage total (%de la population) de 1980 à 2010](https://www.data.gouv.fr/fr/datasets/chomage-total-de-la-population-de-1980-a-2010-dp/)
 3. [Les Homicides intentionnels (pour 100 000 personnes) de 1995 à 2010](https://www.data.gouv.fr/fr/datasets/homicides-intentionnels-pour-100-000-personnes-de-1995-a-2010-dp/)
