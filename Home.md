@@ -1,4 +1,4 @@
-> # Bienvenue sur le Projet ISI de Sébastien Gouverneur et Luc Giffon!
+# Bienvenue sur le Projet ISI de Sébastien Gouverneur et Luc Giffon!
 
 ## Introduction
 
@@ -41,24 +41,25 @@ Creez un fichier settings.xml et ouvrez le avec votre éditeur de texte favori, 
 
 **Attention!! Regardez bien le code et remplacez les champs qui le nécessitent**
 
-`<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-					  https://maven.apache.org/xsd/settings-1.0.0.xsd">
-	<profiles>
-		<profile>
-			<id>_idProfile (ex: votre nom)_</id>
-			<properties>
-				<mysql.host>_hôte (ex:localhost)_</mysql.host>
-				<mysql.port>_port (ex:3306)_</mysql.port>
-				<mysql.db>_base de données (ex:projetisiGouverneurGiffon)_</mysql.db>
-				<mysql.login>_login (ex:root)_</mysql.login>
-				<mysql.password>_password (ex:**aucun**)_</mysql.password>
-<!-- Vous pouvez laisser la balise password vide -->
-			</properties>
-		</profile>
-	</profiles>
-</settings>`
+
+> <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+>   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+>   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+> 					  https://maven.apache.org/xsd/settings-1.0.0.xsd">
+> 	<profiles>
+> 		<profile>
+> 			<id>_idProfile (ex: votre nom)_</id>
+> 			<properties>
+> 				<mysql.host>_hôte (ex:localhost)_</mysql.host>
+> 				<mysql.port>_port (ex:3306)_</mysql.port>
+> 				<mysql.db>_base de données (ex:projetisiGouverneurGiffon)_</mysql.db>
+> 				<mysql.login>_login (ex:root)_</mysql.login>
+> 				<mysql.password>_password (ex:**aucun**)_</mysql.password>
+> <!-- Vous pouvez laisser la balise password vide -->
+> 			</properties>
+> 		</profile>
+> 	</profiles>
+> </settings>`
 
 ### Récupération du projet 
 
