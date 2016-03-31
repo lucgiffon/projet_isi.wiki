@@ -70,6 +70,6 @@ Creez un fichier settings.xml et ouvrez le avec votre éditeur de texte favori, 
 **Attention!! Regardez bien le code et remplacez les champs qui le nécessitent**
 
     cd projet_isi/projet_ISI
-    mvn clean install assembly:single liquibase:update -PidProfile
+    mvn clean install assembly:single liquibase:update -P_idProfile_
     cd target/
     java -jar _nomdujar_
